@@ -1,0 +1,209 @@
+/* Registration Page Styles */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: var(--bg, #f3f4f6);
+}
+
+.register-card {
+  background: var(--bg, #ffffff);
+  border: 1px solid var(--border, #e5e4e7);
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.register-title {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text-h, #08060d);
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.register-subtitle {
+  text-align: center;
+  color: var(--text, #6b6375);
+  margin-bottom: 28px;
+  font-size: 16px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-h, #08060d);
+  margin-bottom: 6px;
+}
+
+.required {
+  color: #ef4444;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--border, #e5e4e7);
+  border-radius: 8px;
+  font-size: 15px;
+  background: var(--bg, #ffffff);
+  color: var(--text-h, #08060d);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #aa3bff;
+  box-shadow: 0 0 0 3px rgba(170, 59, 255, 0.1);
+}
+
+.form-input::placeholder {
+  color: var(--text, #6b6375);
+  opacity: 0.6;
+}
+
+.gender-options {
+  display: flex;
+  gap: 24px;
+  margin-top: 4px;
+}
+
+.gender-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: var(--text-h, #08060d);
+  cursor: pointer;
+}
+
+.gender-radio {
+  width: 18px;
+  height: 18px;
+  accent-color: #aa3bff;
+  cursor: pointer;
+}
+
+.register-button {
+  width: 100%;
+  padding: 12px;
+  background: #aa3bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  margin-top: 8px;
+}
+
+.register-button:hover {
+  background: #8c2fd6;
+}
+
+.register-button:active {
+  transform: scale(0.98);
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 15px;
+  color: var(--text, #6b6375);
+}
+
+.login-anchor {
+  color: #aa3bff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.login-anchor:hover {
+  color: #8c2fd6;
+  text-decoration: underline;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16171d;
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --border: #2e303a;
+  }
+  
+  .register-card {
+    background: var(--bg);
+    border-color: var(--border);
+  }
+  
+  .form-input {
+    background: var(--bg);
+    border-color: var(--border);
+    color: var(--text-h);
+  }
+
+  .form-input:focus {
+    border-color: #c084fc;
+    box-shadow: 0 0 0 3px rgba(192, 132, 252, 0.15);
+  }
+
+  .gender-option {
+    color: var(--text-h);
+  }
+
+  .register-title {
+    color: var(--text-h);
+  }
+
+  .register-button {
+    background: #c084fc;
+  }
+
+  .register-button:hover {
+    background: #a855f7;
+  }
+
+  .login-anchor {
+    color: #c084fc;
+  }
+
+  .login-anchor:hover {
+    color: #a855f7;
+  }
+
+  .gender-radio {
+    accent-color: #c084fc;
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 640px) {
+  .register-card {
+    padding: 28px 20px;
+  }
+
+  .register-title {
+    font-size: 28px;
+  }
+
+  .gender-options {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+} 
